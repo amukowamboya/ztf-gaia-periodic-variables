@@ -82,6 +82,7 @@ Figures are in the notebook. To add images, place them in a figures folder and l
 3. A scalable feature in nested pandas that tests candidate periods and flags aliases and harmonics
 4. Scale from the test region to a much larger sky area with LSDB
 5. Train and evaluate a classifier against Gaia labels
+6. All implementations will come
 
 ## Run it
 
